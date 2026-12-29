@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --color-sand: #FAF8F5;
+  --color-cream: #F2EFE9;
+  --color-palm: #1E4D3B;
+  --color-palm-dark: #15372A;
+  --color-palm-light: #2A6850;
+  --color-terracotta: #D47452;
+  --color-terracotta-dark: #BE5E3C;
+  --color-charcoal: #1F2924;
+  --color-muted: #526058;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-sand);
+    color: var(--color-charcoal);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Subtle tropical texture and smooth transitions */
+.glass-nav {
+  background: rgba(250, 248, 245, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
